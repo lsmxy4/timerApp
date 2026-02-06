@@ -1,7 +1,7 @@
 import React, { useState, useRef } from 'react'
 import TimerDisplay from './TimerDisplay'
 import Button from './Button'
-import "./Timer.css"
+import "./timer.css"
 const Timer = () => {
 
     const formatTime = (time) => {
